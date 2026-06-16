@@ -1,0 +1,637 @@
+/*@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}*/
+
+@font-face {
+    font-family: 'KiddosyRegular';
+    src: url('kiddosy/KiddosyRegular.ttf') format('truetype');
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'KiddosyRegular', sans-serif;
+}
+
+
+
+/* navbar section  */
+
+.navbar-section {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1030;
+}
+
+body {
+    padding-top: 100px;
+}
+
+.navbar {
+    padding: 10px 20px;
+    background: #2B547E;
+}
+
+.navbar .navbar-toggler {
+    color: #fff !important;
+    background: #fff;
+    border-radius: 50%;
+    padding: 15px;
+    outline: none;
+    border: none;
+}
+
+.navbar #navbarNav {
+    text-align: center;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.navbar .navbar-brand img{
+    height: 80px; 
+    width: auto;
+}
+
+.navbar .navbar-brand i {
+    font-size: 25px;
+    background: #088F8F;
+    border-radius: 50%;
+    padding: 10px 15px;
+}
+
+.navbar .collapse {
+    background: #2B547E;
+}
+
+.navbar ul li .bi{
+    background: #fff;
+    color: #1c456d;
+    font-weight: bold;
+    padding: 10px 15px;
+    border-radius: 50%;
+}
+
+.navbar ul li a {
+    color: #f1f1f1;
+    text-decoration: none;
+    text-transform: capitalize;
+    font-size: 18px;
+    margin-right: 40px;
+    margin-top: -12px;
+}
+
+.navbar ul li a:hover {
+    color: #FFA500;
+}
+
+.name{
+    font-size: 30px;
+    background-color: #ecf0f3b4;
+    color: #FFA500;
+    padding: 10px;
+    padding-top: 25px;
+}
+
+/* hero section  */
+
+.hero-section {
+    padding: 20px;
+    background-image: url('../images/beranda.png'); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white; /* opsional, kalau background kamu gelap */
+}
+
+
+.hero-section .text-content {
+    margin-top: 100px;
+}
+
+.hero-section h1 {
+    width: 400px;
+    font-size: 60px;
+    color: #194463;
+    .warna-s { color: #E15726; }
+.warna-i { color: #E37917; }
+.warna-g { color: #E3D816; }
+.warna-m { color: #288CDE; }
+.warna-a { color: #A641AD; }
+.warna-e { color: #5A5DA3; }
+.warna-d { color: #5A5DA3; }
+.warna-u { color: #5A5DA3; }
+
+
+
+    text-transform: none;
+    font-weight: bold;
+    
+}
+
+.hero-section p {
+    margin-top: 30px;
+    color: #080808;
+    font-size: large;
+}
+
+
+.hero-section button {
+    margin-top: 40px;
+    border-radius: 30px;
+    background-color: #FFA500;
+    height: 50px;
+    width: 170px;
+}
+
+.hero-section button:hover {
+    border: 1px solid #FFA500;
+    background: #2B547E;
+}
+
+.hero-section button a {
+    text-decoration: none;
+    color: #fff;
+}
+
+.hero-section img {
+    height: auto;
+    width: 600px;
+    margin-left: 100px;
+}
+
+/*about*/
+
+.about-section {
+    background-color: #F6CFC5;
+    padding: 90px;
+    position: relative;
+}
+/*
+.about-section img {
+    height: 200px;
+    width: auto;
+    margin-top: 60px;
+    border-radius: 40px;
+}
+
+.about-section .text-content h1 {
+    font-size: 50px;
+    margin-top: 20px;
+    font-weight: bold;
+    margin-left: 30px;
+    color: #FF7D05;
+}
+
+.about-section .text-content p {
+    font-size: 17px;
+    margin-top: 50px;
+    margin-left: 30px;
+    color: #194463;
+}*/
+
+.about-section .container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+/* HEADER: Logo + Text */
+.about-section .about-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.about-section .about-row img.logo {
+    width: 300px;
+    height: auto;
+}
+
+.about-section .text-content {
+    width: 50%;
+    text-align: left;
+}
+
+.about-section .text-content h1 {
+    font-size: 50px;
+    color: #FF7D05;
+    font-weight: bold;
+}
+
+.about-section .text-content p {
+    font-size: 20px;
+    color: #194463;
+    line-height: 1.6;
+}
+
+/* TEAM PROFILE */
+.about-section .about-team {
+    display: flex;
+    justify-content: left;
+    gap: 50px;
+    margin-top: 40px;
+    padding-left: 150px;
+    flex-wrap: wrap;
+}
+
+.about-section .profile {
+    background: #fff;
+    padding: 20px;
+    border-radius: 20px;
+    width: 200px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.about-section .profile img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 100%;
+    margin-bottom: 10px;
+}
+
+.about-section .profile .name {
+    font-weight: bold;
+    color: #FF3030;
+    font-size: 25px;
+}
+
+/* MASKOT IMAGE */
+.about-section .about-maskot {
+    position: absolute;
+    right: 200px;
+    bottom: 50px;
+}
+
+.about-section .about-maskot img {
+    width: 400px;
+    height: auto;
+}
+
+/* videopem  */
+
+.videopem {
+    background-color: #9EE5F0;
+    padding: 90px;
+    /* height: 100vh; */
+}
+
+.videopem .text h3 {
+    font-size: 20px;
+    text-transform: capitalize;
+    color: #FF7D05;
+    font-weight: 600;
+}
+
+.videopem .text h1 {
+    font-size: 50px;
+    font-weight: bold;
+    color: #194463;
+    text-transform: capitalize;
+}
+
+.videopem hr {
+    height: 2px;
+    background-color: #194463;
+    border: none;
+}
+
+.videopem .text p {
+    font-size: 20px;
+    color: #194463;
+}
+
+.videopem .card-img-top {
+  width: 100%;
+  height: 174px; /* Samakan tinggi */
+  object-fit: cover; /* atau 'contain' tergantung kebutuhan */
+  display: block;
+  border-radius: 8px;
+}
+
+.videopem .project .card {
+    height: 400px;
+    margin-top: 40px;
+    border-radius: 20px;
+    border: none;
+    margin-left: 30px;
+    box-shadow: 8px 8px 10px rgba(0, 0, 0, 0.3);
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.videopem .project .card:hover {
+    transform: scale(1.2);
+}
+
+.videopem .project .card h4 {
+    font-size: 20px;
+    color: #000000;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.videopem .project .card p {
+    font-size: 15px;
+    color: #000000;
+    margin-left: 0;
+    margin-top: 10px;
+}
+
+.videopem .project .card button {
+    margin-top: 10px;
+    border-radius: 30px;
+    color: #fff;
+    border: none;
+    background-color: #2B547E;
+    height: 40px;
+    width: 120px;
+    text-transform: capitalize;
+}
+
+.videopem .project .card button:hover {
+    background-color: #fff;
+    border: 2px solid #2B547E;
+    color: #2B547E;
+}
+
+/* mat  */
+
+.mat {
+    background-color: #CEE178;
+    padding: 90px;
+    /* height: 100vh; */
+}
+
+.mat .text h3 {
+    font-size: 20px;
+    text-transform: capitalize;
+    color: #FF7D05;
+    font-weight: 600;
+}
+
+.mat .text h1 {
+    font-size: 50px;
+    font-weight: bold;
+    color: #194463;
+    text-transform: capitalize;
+}
+
+.mat hr {
+    height: 2px;
+    background-color: #194463;
+    border: none;
+}
+
+/*.mat .col-lg-6col-md-11 {
+    font-size: 30px;
+
+} */
+
+.mat .text p {
+    font-size: 20px;
+    color: #194463;
+}
+
+.mat .card-img-top {
+  width: 100%;
+  height: 174px; /* Samakan tinggi */
+  object-fit: cover; /* atau 'contain' tergantung kebutuhan */
+  display: block;
+  border-radius: 8px;
+}
+
+.mat .project .card {
+    height: 400px;
+    margin-top: 40px;
+    border-radius: 20px;
+    border: none;
+    margin-left: 30px;
+    box-shadow: 8px 8px 10px rgba(0, 0, 0, 0.3);
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.mat .project .card:hover {
+    transform: scale(1.2);
+}
+
+.mat .project .card h4 {
+    font-size: 20px;
+    color: #000000;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.mat .project .card p {
+    font-size: 15px;
+    color: #000000;
+    margin-left: 0;
+    margin-top: 10px;
+}
+
+.mat .project .card button {
+    margin-top: 10px;
+    border-radius: 30px;
+    color: #fff;
+    border: none;
+    background-color: #2B547E;
+    height: 40px;
+    width: 120px;
+    text-transform: capitalize;
+}
+
+.mat .project .card button:hover {
+    background-color: #fff;
+    border: 2px solid #2B547E;
+    color: #2B547E;
+}
+
+
+/* gim  */
+
+.gim {
+    background-color: #EECC6A;
+    padding: 90px;
+    /* height: 100vh; */
+}
+
+.gim .text h3 {
+    font-size: 20px;
+    text-transform: capitalize;
+    color: #FF7D05;
+    font-weight: 600;
+}
+
+.gim .text h1 {
+    font-size: 50px;
+    font-weight: bold;
+    color: #194463;
+    text-transform: capitalize;
+}
+
+.gim hr {
+    height: 2px;
+    background-color: #194463;
+    border: none;
+}
+
+/*.gim .col-lg-6col-md-11 {
+    font-size: 30px;
+
+} */
+
+.gim .text p {
+    font-size: 20px;
+    color: #194463;
+}
+
+.gim .card-img-top {
+  width: 100%;
+  height: 174px; /* Samakan tinggi */
+  object-fit: cover; /* atau 'contain' tergantung kebutuhan */
+  display: block;
+  border-radius: 8px;
+}
+
+.gim .project .card {
+    height: 400px;
+    margin-top: 40px;
+    border-radius: 20px;
+    border: none;
+    margin-left: 30px;
+    box-shadow: 8px 8px 10px rgba(0, 0, 0, 0.3);
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.gim .project .card:hover {
+    transform: scale(1.2);
+}
+
+.gim .project .card h4 {
+    font-size: 20px;
+    color: #000000;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.gim .project .card p {
+    font-size: 15px;
+    color: #000000;
+    margin-left: 0;
+    margin-top: 10px;
+}
+
+.gim .project .card button {
+    margin-top: 10px;
+    border-radius: 30px;
+    color: #fff;
+    border: none;
+    background-color: #2B547E;
+    height: 40px;
+    width: 120px;
+    text-transform: capitalize;
+}
+
+.gim .project .card button:hover {
+    background-color: #fff;
+    border: 2px solid #2B547E;
+    color: #2B547E;
+}
+
+/* footer section  */
+
+footer {
+    padding: 40px;
+    background: #1c456d;
+}
+
+footer .logo {
+    font-size: 30px;
+    color: #fff;
+    font-weight: 600;
+}
+
+footer .logo i {
+    font-size: 25px;
+    background: #088F8F;
+    border-radius: 50%;
+    padding: 10px 15px;
+}
+
+footer ul li {
+    list-style: none;
+    margin-top: 20px;
+}
+
+footer ul li a {
+    text-decoration: none;
+    color: #d1d1d1;
+    margin-left: 30px;
+    font-size: 15px;
+    text-transform: capitalize;
+    font-weight: 500;
+}
+
+footer ul li a:hover {
+    color: #FFA500;
+}
+
+footer p {
+    color: #fff;
+    margin-top: 20px;
+    font-size: 15px;
+    margin-left: 30px;
+}
+
+.back-to-top {
+    background: #088F8F;
+    height: 50px;
+    width: 50px;
+    color: #fff;
+    border-radius: 50%;
+    font-size: 50px;
+}
+
+@media (max-width:700px) {
+
+    .hero-sectio img {
+        height: 350px;
+        margin-top: 50px;
+    }
+
+    .services-section .services .card {
+        margin-bottom: 50px;
+    }
+
+    .services-section .services .row1 {
+        margin-bottom: 0px;
+    }
+
+    .about-section{
+        padding: 50px 30px;
+    }
+    .about-section img {
+        height: 300px;
+    }
+
+    .contact-section{
+        padding: 50px;
+    }
+
+    footer ul li a {
+        margin-left: 5px;
+        letter-spacing: 0;
+    }
+}
